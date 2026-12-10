@@ -9,12 +9,12 @@
     "preview": "vp preview"
   },
   "dependencies": {
-    "@maplibre/maplibre-gl-geocoder": "^1.9.4",
+    "@maplibre/maplibre-gl-geocoder": "^1.10.0",
     "@watergis/maplibre-gl-export": "^5.2.0",
     "es-toolkit": "^1.53.2",
     "flatgeobuf": "^4.6.1",
     "map-gl-utils": "^0.50.4",
-    "maplibre-gl": "^6.19.0",
+    "maplibre-gl": "^6.21.0",
     "pmtiles": "^4.5.0"
   },
   "devDependencies": {
@@ -25,7 +25,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.28.0",
       "onFail": "download"
     }
   }
